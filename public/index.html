@@ -313,17 +313,21 @@
   <!-- ===== First visit welcome (welcome.js) ===== -->
   <section id="welcome" class="gate welcome hidden" aria-label="Welcome to A2B">
     <div class="gate-card">
-      <div id="welcome-lang" class="w-lang" translate="no"></div>
-      <img src="/icon.svg" alt="" width="64" height="64">
-      <h2>Welcome to A2B</h2>
-      <p>Free navigation for Malaysia, built by one person with an AI coding assistant and still improving.</p>
-      <ul class="w-list">
-        <li><span>🗺️</span>Search places, pick a route, and get turn-by-turn voice</li>
-        <li><span>🚧</span>It's a beta: 50 drivers at a time, and no CarPlay or Android Auto yet</li>
-        <li><span>📍</span>Next, your phone asks to share your location so A2B can show where you are</li>
-      </ul>
-      <p id="welcome-install" class="w-install"></p>
-      <button id="welcome-go" class="btn primary wide">Let's go</button>
+      <div class="w-col">
+        <div id="welcome-lang" class="w-lang" translate="no"></div>
+        <img src="/icon.svg" alt="" width="64" height="64">
+        <h2>Welcome to A2B</h2>
+        <p>Free navigation for Malaysia, built by one person with an AI coding assistant and still improving.</p>
+      </div>
+      <div class="w-col">
+        <ul class="w-list">
+          <li><span>🗺️</span>Search places, pick a route, and get turn-by-turn voice</li>
+          <li><span>🚧</span>It's a beta: 50 drivers at a time, and no CarPlay or Android Auto yet</li>
+          <li><span>📍</span>Next, your phone asks to share your location so A2B can show where you are</li>
+        </ul>
+        <p id="welcome-install" class="w-install"></p>
+        <button id="welcome-go" class="btn primary wide">Let's go</button>
+      </div>
     </div>
   </section>
 

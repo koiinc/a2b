@@ -705,6 +705,21 @@ body.driving .toast { top: calc(140px + var(--safe-top)); }
 .w-install:empty { display: none; }
 .w-install b { color: var(--text); }
 .w-ic { display: inline-flex; vertical-align: -3px; color: var(--accent-text); }
+/* Two columns only on a short landscape screen; elsewhere the card is one column as before. */
+.w-col { display: contents; }
+
+/* A landscape phone or a car screen (e.g. a 1920x720 head unit, about 1290x480 in CSS pixels) is too short for the
+   one-column card: Let's go ended up below the screen. Side by side, the greeting on the left and the list and
+   Let's go on the right, it fits. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .welcome { padding-top: calc(12px + var(--safe-top)); padding-bottom: 12px; }
+  .welcome .gate-card { width: min(760px, 100%); grid-template-columns: 1fr 1fr; column-gap: 28px; align-items: start; padding: 20px 22px; }
+  .w-col { display: grid; gap: 10px; justify-items: start; align-content: start; min-width: 0; }
+  .w-col .btn { justify-self: stretch; }
+  .welcome .gate-card img { width: 52px; height: 52px; }
+  .w-list { gap: 8px; }
+  .w-install { padding: 10px 12px; }
+}
 
 /* Parking near the destination (trip menu › Parking nearby). */
 #parking { z-index: 16; user-select: none; -webkit-user-select: none; }
